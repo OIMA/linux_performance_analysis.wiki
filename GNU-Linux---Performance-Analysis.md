@@ -23,6 +23,14 @@ Performance isn't something that you can start testing at the end of your develo
 
 **Why we have to use the "most common performance tools" ?**
 
+LMbench: Is a test focused on memory (read / write / cache), latencies, and CPU clock rate, covering such areas.
+Fio: Is a test focused on Input Output with several other interesting stuff
+Unixbench: TBD
+IOzone: Similar to Fio, but is focused on disk performance.
+IOping: As his name indicate
+LatencyTOP: Shows the latencies of different system components, very important to debug and root cause.
+
+**More stuff to be defined**
 
 
 
