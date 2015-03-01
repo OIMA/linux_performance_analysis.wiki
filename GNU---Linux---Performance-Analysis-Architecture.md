@@ -1,4 +1,3 @@
 
-[Image](https://drive.google.com/file/d/0B207HtDYtcB-YW9VNEdaeDhiR0k/view?usp=sharing)
-
+[Image](https://drive.google.com/file/d/0B207HtDYtcB-eDhVbGhtSWNabHM/view?usp=sharing)
 
