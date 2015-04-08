@@ -12,7 +12,8 @@ This packages are required to mount the Linux_performance box
 
 * [Vagrant](https://www.vagrantup.com/) - Virtual machine manager
 * [Virtual Box](https://www.virtualbox.org/) - Virtual machine application 
-* ```vagrant-vguest``` On command line, once vagrant is installed, run the following command ```vagrant plugging install vagrant-vbguest
+* vagrant-vguest - On command line, once vagrant is installed, run the following command ```vagrant plugging install vagrant-vbguest```
+
 ### Installation
 
 Select the GNU/Linux distribution that fits your actual needs, the catalog for different vagrant boxes (boxes without the set of tools for testing) is [here](https://atlas.hashicorp.com/boxes/).
